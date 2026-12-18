@@ -6,7 +6,7 @@
     "date": "2026-10-09T19:00",
     "place": "POP UP",
     "address": "Київ, Кирилівська, 60",
-    "image": "assets/img/a0e3.jpg_v35-banner"
+    "image": "assets/img/a0e3.jpg"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "date": "2026-09-25T19:00",
     "place": "Київський культурний кластер \"Краків\"",
     "address": "Київ, вул. Русанівська Набережна, 12",
-    "image": "assets/img/8a6d.jpg_v35-banner"
+    "image": "assets/img/8a6d.jpg"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "date": "2026-10-02T18:30",
     "place": "Тернопільська обласна філармонія",
     "address": "Тернопіль, вул. Князя Острозького, 11",
-    "image": "assets/img/9440.jpg_v35-banner"
+    "image": "assets/img/9440.jpg"
   },
   {
     "id": 4,
