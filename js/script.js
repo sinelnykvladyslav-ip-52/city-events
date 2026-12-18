@@ -268,7 +268,7 @@ const EventCard = {
         </time>
         <p class="category">{{ categoryLabel }}</p>
       </div>
-      <h3><a v-if="linked" :href="href" data-link v-html="title"></a><span v-else v-html="title"></span></h3>
+      <h3><a v-if="linked" :href="href" data-link>{{ title }}</a><template v-else>{{ title }}</template></h3>
       <p class="card-days" :class="{ 'card-days--today': daysLeft === 0, 'card-days--past': daysLeft < 0 }">{{ daysText }}</p>
       <days-progress :days-left="daysLeft"></days-progress>
       <img v-if="image" :src="image" :alt="title">
